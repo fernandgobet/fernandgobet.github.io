@@ -19,6 +19,9 @@ main { max-width:46rem; margin:0 auto; padding:2.6rem 1.5rem 4rem; }
 main > p { margin:0 0 1rem; text-align:justify; hyphens:auto; }
 h2 { font-weight:500; font-variant:small-caps; letter-spacing:.14em; font-size:1.25rem; margin:3rem 0 1.4rem; display:flex; align-items:center; gap:1rem; clear:both; }
 h2::before, h2::after { content:""; flex:1; border-top:1px solid var(--rule); }
+h3 { font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; font-size:.66rem; font-weight:600; letter-spacing:.11em; text-transform:uppercase; color:var(--muted); margin:2rem 0 .8rem; }
+h2 + h3 { margin-top:0; }
+main > h2:first-child { margin-top:0; }
 
 .portrait { float:right; width:15rem; margin:.4rem 0 1.2rem 2.2rem; }
 .portrait img { display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:50% 38%; }
@@ -44,6 +47,8 @@ figcaption a:hover { color:var(--accent); }
 .pair { display:grid; grid-template-columns:1fr 1fr; gap:1.4rem; }
 .pair .plate img { aspect-ratio:3/2; object-fit:cover; }
 .pair .plate.top img { object-position:50% 12%; }
+.video { margin-bottom:2.2rem; }
+.video iframe { display:block; width:100%; height:auto; aspect-ratio:16/9; border:0; }
 .inset { float:right; width:17rem; margin:.4rem 0 1rem 2rem; }
 .inset img { display:block; width:100%; height:auto; }
 .pair, .plate { clear:both; }
@@ -58,6 +63,8 @@ ul.links li + li::before { content:"·"; margin:0 .8rem; color:var(--muted); }
 ol.pubs { list-style:none; margin:0; padding:0; }
 ol.pubs li { padding-left:2rem; text-indent:-2rem; margin-bottom:.75rem; }
 ol.pubs cite { font-style:italic; }
+ol.books li { display:grid; grid-template-columns:6.5rem 1fr; gap:1.8rem; align-items:center; padding-left:0; text-indent:0; margin-bottom:1.8rem; }
+ol.books img { display:block; width:100%; height:auto; border:1px solid var(--rule); }
 
 footer { border-top:3px double var(--rule); max-width:46rem; margin:0 auto; padding:1.2rem 1.5rem 3rem; text-align:center; color:var(--muted); font-size:.85rem; font-style:italic; }
 
@@ -70,4 +77,5 @@ footer { border-top:3px double var(--rule); max-width:46rem; margin:0 auto; padd
   main > p { text-align:left; }
   .inset { float:none; width:100%; margin:0 0 1.4rem; }
   .pair { grid-template-columns:1fr; gap:0; }
+  ol.books li { grid-template-columns:4.5rem 1fr; gap:1.1rem; }
 }
